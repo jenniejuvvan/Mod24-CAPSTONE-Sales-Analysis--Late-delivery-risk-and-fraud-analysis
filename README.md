@@ -1,5 +1,5 @@
 
-# Module 24 FINAL - CAPSTONE: Sales Analysis - Late delivery risk and fraud analysis 
+# Module 24 FINAL - CAPSTONE: Sales Analysis - Late Delivery Risk and Fraud Detection Analysis 
 
 ## Introduction
 
